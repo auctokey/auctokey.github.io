@@ -31,3 +31,4 @@ main h1{margin:22px 0 0}section h2{margin-top:6px}
 main .sub{margin-left:0}
 .back{margin:14px 0 0}.back a{display:inline-block;background:var(--navy);color:var(--gold);text-decoration:none;font-size:14px;padding:7px 14px;border-radius:16px;border:1px solid var(--gold)}
 header.top img{height:auto;width:min(210px,60%);aspect-ratio:900/355}
+.hero{padding:14px 0 0}.hero h1{font-size:22px}.hero .hi{margin:8px 0 0;font-size:14.5px;line-height:1.6;color:#3d3620}.tiles{margin:14px 0 6px}.tile{min-height:96px}.tile.wide{min-height:72px}.why p{margin:0 0 8px;font-size:14.5px}.why p:last-child{margin:0}

@@ -33,3 +33,18 @@ main .sub{margin-left:0}
 header.top img{height:auto;width:min(210px,60%);aspect-ratio:900/355}
 .hero{padding:14px 0 0}.hero h1{font-size:22px}.hero .hi{margin:8px 0 0;font-size:14.5px;line-height:1.6;color:#3d3620}.tiles{margin:14px 0 6px}.tile{min-height:96px}.tile.wide{min-height:72px}.why p{margin:0 0 8px;font-size:14.5px}.why p:last-child{margin:0}
 .hi .gold{color:#8a6d2b;font-weight:700}.why4{display:grid;grid-template-columns:1fr 1fr;gap:10px}.why4 .card{margin:0}.why4 b{display:block;font-size:15px;color:#8a6d2b}.why4 p{margin:6px 0 0;font-size:13.5px;line-height:1.55}@media(max-width:380px){.why4{grid-template-columns:1fr}}
+.reqform label{display:block;margin:0 0 12px;font-size:14px;font-weight:600}.reqform em{font-style:normal;color:#b3402a;font-size:12px;margin-left:4px}.reqform em.o{color:#777}
+.reqform input[type=text],.reqform input[type=date],.reqform select,.reqform textarea{display:block;width:100%;margin-top:5px;padding:10px;border:1px solid #cdbf93;border-radius:8px;font-size:16px;background:#fffdf7;font-family:inherit;color:var(--navy)}
+.reqform fieldset{border:0;padding:0;margin:0 0 12px}.reqform legend{font-size:14px;font-weight:600;margin-bottom:6px}
+.reqform .opt{display:flex;gap:10px;align-items:flex-start;background:#fffdf7;border:1px solid #cdbf93;border-radius:10px;padding:10px;margin:0 0 8px;font-weight:400}.reqform .opt input{margin-top:5px;transform:scale(1.3)}.reqform .opt small{display:block;color:#5e5640;font-size:12.5px;margin-top:2px}
+.gobtn{display:block;width:100%;background:var(--gold);color:var(--navy);border:0;border-radius:12px;padding:15px;font-size:17px;font-weight:700}.warn{font-size:13px;color:#5e5640;margin:0 0 12px}
+.fmsg{min-height:22px;font-size:14px;margin:10px 0}.fmsg.ok{color:#1f7a4f;font-weight:700}.fmsg.bad{color:#b3402a;font-weight:700}
+.reqmenu{background:var(--gold);color:var(--navy)!important;font-weight:700}
+.tile.req{grid-column:1/3;min-height:72px;background:var(--gold);border-color:#8a6d2b}.tile.req b{color:var(--navy)}.tile.req span{color:#2b2414}
+.reqbar{max-width:760px;margin:26px auto 0;padding:0 16px}.reqbar a{display:block;text-align:center;background:var(--gold);color:var(--navy);text-decoration:none;font-weight:700;padding:14px;border-radius:12px;font-size:16px}
+footer .biz{margin:0 0 8px;color:#d8cfb0}
+.reqsimple{text-align:center;padding:22px 16px}.reqsimple .lead{font-size:19px;font-weight:700;margin:0 0 6px}.reqsimple .eg{margin:0 0 18px;color:#5e5640;font-size:14px}
+a.gobtn{text-decoration:none;text-align:center;font-size:19px;padding:18px}
+.prods{list-style:none;padding:0;margin:20px 0 0;text-align:left;font-size:14px}.prods li{border-top:1px solid #eadfbf;padding:9px 0}.prods small{display:block;color:#5e5640;font-size:12.5px}
+.check{margin:8px 0;padding-left:20px}.check li{margin:4px 0;font-size:14.5px}.card p{margin:6px 0 0;font-size:14.5px}.card>b{color:#8a6d2b}
+.faq details{background:#fff;border:1px solid var(--gold);border-radius:10px;margin:10px 0;padding:0}.faq summary{padding:14px 16px;font-weight:700;cursor:pointer;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";float:right;color:#8a6d2b}.faq details[open] summary::after{content:"−"}.faq details p{margin:0;padding:0 16px 14px;font-size:14.5px}

@@ -136,3 +136,4 @@ article h3{font-size:1.05em;margin:1.3em 0 .4em;color:#0f1a33;border-left:4px so
 .gate .gate-in{border:0}
 @media(min-width:900px){.gwide{height:196px}}
 .morelink{margin:22px 0}.morelink a{display:inline-block;background:#0f1a36;color:#e3c67a;border:1px solid #b89b5c;border-radius:999px;padding:10px 22px;font-weight:700;text-decoration:none}.morelink a:hover{background:#b89b5c;color:#0f1a36}
+.gocta{text-align:center;margin:18px 0}.gocta a{display:inline-block;background:#b89b5c;color:#0f1a36;border-radius:999px;padding:13px 40px;font-weight:800;font-size:18px;text-decoration:none;letter-spacing:.5px}.gocta a:hover{background:#0f1a36;color:#e3c67a;box-shadow:inset 0 0 0 1px #b89b5c}

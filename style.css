@@ -114,3 +114,7 @@ footer .biz a{color:inherit}
 .src a{color:#7a5a12}
 .nfilter{display:flex;gap:8px;margin:10px 0}.nfilter select{font-size:15px;padding:8px;border:1px solid #c9a85c;border-radius:8px;background:#fffdf6}
 .side li a[href*="/news/"]{}
+.tm{background:none;border:0;border-bottom:2px dotted #c9a85c;color:inherit;font:inherit;padding:0;cursor:help}
+.tmb{display:block;background:#fff8e0;border:1px solid #c9a85c;border-radius:10px;padding:8px 10px;margin:6px 0;font-size:.92em;line-height:1.6;color:#3a2f10}
+.gl dt{font-weight:800;margin-top:14px;color:#0f1a33}.gl dd{margin:4px 0 0;line-height:1.7}
+.next{margin-top:18px}

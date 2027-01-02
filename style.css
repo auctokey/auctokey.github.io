@@ -120,3 +120,6 @@ footer .biz a{color:inherit}
 .next{margin-top:18px}
 .sgrp{border:1px solid #c9a85c;border-radius:10px;background:#fffdf6;margin:8px 0;padding:6px 12px}
 .sgrp summary{cursor:pointer;font-weight:700;padding:6px 0}
+
+.pgs{display:flex;flex-direction:column;gap:14px}.pg{margin:0}.pgb{display:block;width:100%;padding:0;border:1px solid #d9cfae;border-radius:8px;background:#fff;overflow:hidden;cursor:zoom-in}.pgb img{display:block;width:100%;height:auto;aspect-ratio:734/413}.pg figcaption{text-align:center;font-size:.85rem;color:#666;margin-top:4px}
+#pgz{position:fixed;inset:0;z-index:999;background:rgba(10,16,30,.92)}#pgz[hidden]{display:none}#pgx{position:absolute;top:10px;right:10px;z-index:2;padding:8px 14px;border-radius:8px;border:0;background:#c9a24a;color:#0f1a33;font-weight:700}.pgzi{position:absolute;inset:0;overflow:auto;padding:56px 0 20px;-webkit-overflow-scrolling:touch}.pgzi img{width:220%;max-width:none;display:block;margin:0 auto;background:#fff}@media(min-width:800px){.pgzi img{width:auto;max-width:96%}}

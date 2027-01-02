@@ -82,3 +82,15 @@ header.top img{width:min(150px,44%)}
 table.tbl{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95em}
 table.tbl th,table.tbl td{border:1px solid #d9d2bd;padding:8px 10px;text-align:left;vertical-align:top}
 table.tbl th{background:#f3eedd}
+.gate-art{width:170px;height:auto;display:block;margin:0 auto 6px}
+.cs{margin:18px auto 0;max-width:480px;background:rgba(255,255,255,.08);border:1px solid #7a6638;border-radius:14px;padding:14px;text-align:left}
+.cs-t{color:var(--gold);font-weight:800;font-size:15px;margin-bottom:8px}
+.cs-row{display:flex;gap:8px;align-items:center;margin-bottom:8px;color:#fff}
+.cs select,.cs input{flex:1;min-width:0;font-size:16px;padding:10px;border-radius:9px;border:1px solid #c9a85c;background:#fffdf6;color:#0f1a33}
+.cs-row select#cs-year{flex:0 0 88px}
+.cs input{flex:1}
+.cs button{background:var(--gold);color:var(--navy);border:0;font-weight:800;font-size:16px;padding:10px 16px;border-radius:9px}
+.cs-out{background:#fffdf6;color:#0f1a33;border-radius:9px;padding:10px 12px;font-size:14px;line-height:1.7;margin-bottom:8px}
+.cs-out a{color:#7a5a12;font-weight:700}
+.cs-n{margin:0;font-size:11.5px;color:#b9ae90;line-height:1.5}
+@media(max-width:899px){.gate-art{width:92px;margin-bottom:0}.gate-in .g2{display:none}.gate-btn{display:none}.gate-in{padding:12px 12px 14px}.gate-in h1{font-size:22px;margin:6px 0 4px}.gate-in .g1{font-size:14px;margin-bottom:0}.cs{margin-top:10px;padding:10px}.cs-t{margin-bottom:6px}.cs-row{margin-bottom:6px}.cs select,.cs input{padding:8px}.cs-n{font-size:10.5px}.gate-in small{display:none}}

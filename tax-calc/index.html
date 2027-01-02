@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>취득세 계산기 | 경매 낙찰 취득세·지방교육세·농특세 경매분석 옥토키</title><meta name="description" content="낙찰가와 종류를 고르면 중과가 아닌 경우의 취득세, 지방교육세, 농어촌특별세를 계산합니다. 입력한 값은 저장하지 않습니다."><link rel="canonical" href="https://auctokey.co.kr/tax-calc/">
+<meta name="naver-site-verification" content="b69aa607bbce004f547968bceaec4c21fd95b010"><meta name="naver-site-verification" content="ea9437d591345e078e1715b830e88c071fdd72ba">
+<meta property="og:title" content="취득세 계산기 | 경매 낙찰 취득세·지방교육세·농특세 경매분석 옥토키"><meta property="og:description" content="낙찰가와 종류를 고르면 중과가 아닌 경우의 취득세, 지방교육세, 농어촌특별세를 계산합니다. 입력한 값은 저장하지 않습니다."><meta property="og:type" content="article"><meta property="og:locale" content="ko_KR">
+<link rel="alternate" type="application/rss+xml" title="옥토키 글" href="https://auctokey.co.kr/feed.xml"><link rel="stylesheet" href="../style.css"></head><body>
+<header class="top"><button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false">☰<span>메뉴</span></button><a href="https://auctokey.co.kr/"><img src="../img/logo.png" alt="경매분석 옥토키"></a></header>
+<div class="shade" id="shade"></div>
+<div class="wrap"><aside class="side" id="side"><div class="sidehead"><b>카테고리</b><button class="x" id="sidex" aria-label="메뉴 닫기">✕</button></div><ul><li><a href="https://auctokey.co.kr/" class="">메인</a></li><li><a href="https://auctokey.co.kr/about/" class="">서비스 소개</a></li><li><a href="https://auctokey.co.kr/samples/" class="">샘플 보고서</a></li><li><a href="https://auctokey.co.kr/cases/" class="">분석사건</a></li><li><a href="https://auctokey.co.kr/order/" class="">보고서 의뢰</a></li><li><a href="https://auctokey.co.kr/sites/" class="">경매 사이트 모음</a></li><li><a href="https://auctokey.co.kr/stats/" class="">낙찰통계분석 <em>4</em></a></li><li><a href="https://auctokey.co.kr/info/" class="">부동산 경매 정보 <em>19</em></a></li><li><a href="https://auctokey.co.kr/news/" class="">부동산 소식 <em>37</em></a></li><li><a href="https://auctokey.co.kr/news/press/" class="">· 뉴스 <em>2</em></a></li><li><a href="https://auctokey.co.kr/news/policy/" class="">· 정책 <em>10</em></a></li><li><a href="https://auctokey.co.kr/news/notice/" class="">· 고시·공람 <em>22</em></a></li><li><a href="https://auctokey.co.kr/news/incident/" class="">· 경매 사건·사고 <em>3</em></a></li><li><a href="https://auctokey.co.kr/faq/" class="">Q&amp;A</a></li></ul></aside>
+<main><p class="back"><a href="https://auctokey.co.kr/">← 메인으로</a></p><h1>취득세 계산기</h1><p class="sub">경매 낙찰 등 유상으로 취득할 때, 중과가 아닌 경우의 취득세·지방교육세·농어촌특별세를 계산합니다.</p>
+<div class="card tc"><form id="tc" autocomplete="off">
+<label>종류<select id="tc-k"><option value="h">주택</option><option value="o">주택 외 건물·토지(농지 제외)</option><option value="f">농지</option></select></label>
+<label>낙찰가(만 원)<input id="tc-p" inputmode="numeric" placeholder="예: 50000" aria-label="낙찰가 만원"></label>
+<label id="tc-a-w">전용면적<select id="tc-a"><option value="s">85㎡ 이하</option><option value="l">85㎡ 초과</option></select></label>
+<label id="tc-n-w">취득 후 1세대 주택 수<select id="tc-n"><option value="1">1주택(무주택자가 취득)</option><option value="2">2주택 이상이 되거나 법인</option></select></label>
+<button type="submit">계산</button></form><div id="tc-o" class="cs-out" hidden></div>
+<p class="cs-n">입력한 값은 저장하거나 보내지 않습니다. 감면, 가산세, 등기 비용은 포함하지 않은 참고 계산입니다. 지방세법 제11조 기준입니다.</p></div>
+<section><h2>계산 기준</h2><p>주택 유상취득 6억 원 이하 1%, 6억 초과 9억 이하 (가액×2/3억−3)%, 9억 초과 3%. 주택 외 4%, 농지 3%. 지방교육세는 주택 외·농지 (세율−2%)×20%, 주택 세율×50%×20%. 농어촌특별세는 2%분의 10%(85㎡ 이하 주택 제외). 표와 중과 설명은 <a href="https://auctokey.co.kr/posts/acquisition-tax-costs/">취득세와 등기 비용</a> 글에서 볼 수 있습니다.</p></section>
+<script>(function(){var f=document.getElementById('tc');function g(i){return document.getElementById(i)}
+function tog(){var h=g('tc-k').value==='h';g('tc-a-w').style.display=h?'':'none';g('tc-n-w').style.display=h?'':'none'}g('tc-k').onchange=tog;tog();
+function w(n){return Math.floor(n/10)*10}function fmt(n){return n.toLocaleString('ko-KR')+'원'}
+f.onsubmit=function(e){e.preventDefault();var o=g('tc-o');o.hidden=false;var p=parseInt((g('tc-p').value||'').replace(/\D/g,''),10)*10000;if(!p){o.textContent='낙찰가를 입력해 주세요.';return}
+var k=g('tc-k').value,r,edu,nong;
+if(k==='h'){if(g('tc-n').value==='2'){o.innerHTML='2주택 이상이거나 법인이면 중과 대상일 수 있어 이 계산기로는 계산하지 않습니다. <a href="https://auctokey.co.kr/posts/acquisition-tax-costs/">중과 대상 표</a>를 확인하세요.';return}
+var b=p/1e8;r=b<=6?0.01:(b<=9?Math.round((b*2/3-3)*10000)/1000000:0.03);edu=p*r*0.5*0.2;nong=g('tc-a').value==='l'?p*0.02*0.1:0}
+else{r=k==='o'?0.04:0.03;edu=p*(r-0.02)*0.2;nong=p*0.02*0.1}
+var t=p*r;o.innerHTML='취득세율 '+(r*100).toFixed(4).replace(/0+$/,'').replace(/\.$/,'')+'%<br>취득세 '+fmt(w(t))+'<br>지방교육세 '+fmt(w(edu))+'<br>농어촌특별세 '+fmt(w(nong))+'<br><b>합계 '+fmt(w(t)+w(edu)+w(nong))+'</b>'}})();</script>
+</main></div>
+<script>(function(){var b=document.body,o=function(v){b.classList.toggle('sopen',v);document.getElementById('burger').setAttribute('aria-expanded',v)};document.getElementById('burger').onclick=function(){o(!b.classList.contains('sopen'))};document.getElementById('sidex').onclick=function(){o(false)};document.getElementById('shade').onclick=function(){o(false)}})();document.addEventListener('click',function(e){var t=e.target;document.querySelectorAll('.tmb').forEach(function(x){x.remove()});if(t.classList&&t.classList.contains('tm')){var d=document.createElement('span');d.className='tmb';d.textContent=t.getAttribute('data-d');t.after(d)}})</script>
+<footer><p class="biz">문의 <a href="mailto:land7289@naver.com">land7289@naver.com</a></p>보고서와 글은 공개된 자료를 정리한 참고용 분석이며 투자 권유나 법률·세무 자문이 아닙니다. 입찰 여부와 금액의 결정, 그 결과의 책임은 입찰하는 분에게 있습니다.</footer></body></html>

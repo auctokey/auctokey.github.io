@@ -100,3 +100,9 @@ table.tbl th{background:#f3eedd}
 .gate-in .g0{margin:0 0 4px;color:#fff;font-size:17px;font-weight:700}
 @media(min-width:900px){.gate-scene{height:190px}}
 @media(max-width:899px){.gate-scene{height:96px}.gate-in{margin:8px;padding-top:10px}.gate-in .g0{font-size:14px;margin:0 0 2px}.cs-n{font-size:11px}}
+.official{display:flex;gap:8px;max-width:480px;margin:10px auto 0}
+.official a{flex:1;display:block;text-decoration:none;text-align:center;background:var(--gold);color:var(--navy);border-radius:11px;padding:10px 6px}
+.official a b{display:block;font-size:15px}.official a span{font-size:12px}
+.official-n{margin:6px 0 0;font-size:11.5px;color:#b9ae90}
+footer .biz a{color:inherit}
+@media(max-width:899px){.official{margin-top:8px}.official a{padding:7px 4px}.official a b{font-size:13.5px}.official a span{font-size:11px}.official-n{margin-top:4px;font-size:10.5px}}

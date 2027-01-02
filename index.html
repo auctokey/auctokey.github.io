@@ -7,11 +7,17 @@
 <div class="shade" id="shade"></div>
 <div class="wrap"><aside class="side" id="side"><div class="sidehead"><b>카테고리</b><button class="x" id="sidex" aria-label="메뉴 닫기">✕</button></div><ul><li><a href="https://auctokey.co.kr/" class="on">메인</a></li><li><a href="https://auctokey.co.kr/about/" class="">서비스 소개</a></li><li><a href="https://auctokey.co.kr/samples/" class="">샘플 보고서</a></li><li><a href="https://auctokey.co.kr/cases/" class="">분석사건</a></li><li><a href="https://auctokey.co.kr/order/" class="">보고서 의뢰</a></li><li><a href="https://auctokey.co.kr/stats/" class="">낙찰통계분석 <em>4</em></a></li><li><a href="https://auctokey.co.kr/info/" class="">부동산 경매 정보 <em>4</em></a></li><li><a href="https://auctokey.co.kr/news/" class="">부동산 소식 <em>2</em></a></li><li><a href="https://auctokey.co.kr/faq/" class="">Q&amp;A</a></li></ul></aside>
 <main><div class="gate"><div class="gate-in">
+<svg class="gate-art" viewBox="0 0 220 110" role="img" aria-label="법원 건물과 법봉 그림"><g fill="none" stroke="#c9a85c" stroke-width="2.2" stroke-linejoin="round"><path d="M30 44 L90 14 L150 44 Z"/><path d="M36 50 H144"/><path d="M46 54 V88 M68 54 V88 M90 54 V88 M112 54 V88 M134 54 V88"/><path d="M34 92 H146 M28 100 H152"/><circle cx="90" cy="34" r="5"/><g transform="rotate(-35 184 50)"><rect x="166" y="36" width="36" height="16" rx="3" fill="#c9a85c"/><path d="M184 52 V92"/></g><path d="M164 100 H206" stroke-width="3"/></g></svg>
 <small>EXPERT AUCTION ANALYSIS</small>
 <h1>옥토키에<br>오신 것을 환영합니다</h1>
 <p class="g1">경매와 땅을 여는 열쇠</p>
 <p class="g2">권리분석부터 매도 전략까지, 경매 사건을 A부터 Z까지 세밀하게 분석합니다. 통계와 확률로 판단하는 옥토키만의 분석 시스템입니다.</p>
 <a class="gate-btn" href="https://auctokey.co.kr/about/">서비스 소개 보기</a>
+<form class="cs" id="cs" autocomplete="off"><div class="cs-t">경매사건 찾아보기</div>
+<div class="cs-row"><select id="cs-court" aria-label="법원"><option value="">법원 선택</option><option>서울중앙지방법원</option><option>서울동부지방법원</option><option>서울남부지방법원</option><option>서울북부지방법원</option><option>서울서부지방법원</option><option>의정부지방법원</option><option>인천지방법원</option><option>수원지방법원</option><option>성남지원</option><option>안산지원</option><option>안양지원</option><option>평택지원</option><option>여주지원</option><option>고양지원</option><option>부천지원</option><option>춘천지방법원</option><option>대전지방법원</option><option>청주지방법원</option><option>대구지방법원</option><option>부산지방법원</option><option>울산지방법원</option><option>창원지방법원</option><option>광주지방법원</option><option>전주지방법원</option><option>제주지방법원</option></select></div>
+<div class="cs-row"><select id="cs-year" aria-label="연도"><option>2027</option><option selected>2026</option><option>2025</option><option>2024</option><option>2023</option></select><span>타경</span><input id="cs-no" inputmode="numeric" pattern="[0-9]*" maxlength="6" placeholder="사건 번호" aria-label="사건 번호"><button type="submit">검색</button></div>
+<div class="cs-out" id="cs-out" hidden></div>
+<p class="cs-n">입력한 내용은 저장하거나 보내지 않습니다. 전국 경매 물건을 보여 주는 검색이 아니라, 옥토키 분석 사례 확인과 사건 확인 방법 안내입니다.</p></form>
 </div></div>
 <h2 class="gh">둘러보기</h2>
 <div class="tiles">
@@ -22,6 +28,19 @@
 <a class="tile" href="https://auctokey.co.kr/stats/"><b>낙찰통계분석</b><span>2026년 낙찰가율·매각률</span></a>
 <a class="tile" href="https://auctokey.co.kr/news/"><b>부동산 소식</b><span>국토부 발표·지자체 고시공람</span></a><a class="tile wide" href="https://auctokey.co.kr/info/"><b>부동산 경매 정보</b><span>권리분석·입찰가·사건번호 보는 법</span></a>
 </div>
-<div class="card cta"><b>사건번호만 있으면 시작합니다</b><p>크몽에서 '경매분석 옥토키'를 검색해 주세요. (판매 준비 중)</p></div></main></div>
+<div class="card cta"><b>사건번호만 있으면 시작합니다</b><p>크몽에서 '경매분석 옥토키'를 검색해 주세요. (판매 준비 중)</p></div><script>
+(function(){
+var f=document.getElementById('cs');if(!f)return;
+var KNOWN={}; // 분석 사례가 공개되면 '법원|연도|번호' -> 주소
+f.onsubmit=function(e){e.preventDefault();
+var c=document.getElementById('cs-court').value,y=document.getElementById('cs-year').value,n=document.getElementById('cs-no').value.replace(/\D/g,''),o=document.getElementById('cs-out');
+o.hidden=false;
+if(!c||!n){o.textContent='법원과 사건 번호를 입력해 주세요.';return}
+var k=c+'|'+y+'|'+n,t=y+'타경'+n;
+if(KNOWN[k]){o.innerHTML='<b>'+c+' '+t+'</b>: 옥토키가 분석한 사건입니다. <a href="'+KNOWN[k]+'">분석 내용 보기</a>';return}
+o.innerHTML='<b>'+c+' '+t+'</b>: 옥토키에 공개된 분석 기록은 없습니다.<br>① 법원경매정보(<a href="https://www.courtauction.go.kr" target="_blank" rel="noopener">courtauction.go.kr</a>)에서 사건 내용을 확인하세요. <a href="https://auctokey.co.kr/posts/how-to-read-case-number/">사건번호 보는 법</a><br>② 이 사건의 분석 보고서가 필요하면 <a href="https://auctokey.co.kr/order/">보고서 의뢰</a>'};
+})();
+</script>
+</main></div>
 <script>(function(){var b=document.body,o=function(v){b.classList.toggle('sopen',v);document.getElementById('burger').setAttribute('aria-expanded',v)};document.getElementById('burger').onclick=function(){o(!b.classList.contains('sopen'))};document.getElementById('sidex').onclick=function(){o(false)};document.getElementById('shade').onclick=function(){o(false)}})()</script>
 <footer>보고서와 글은 공개된 자료를 정리한 참고용 분석이며 투자 권유나 법률·세무 자문이 아닙니다. 입찰 여부와 금액의 결정, 그 결과의 책임은 입찰하는 분에게 있습니다.</footer></body></html>
